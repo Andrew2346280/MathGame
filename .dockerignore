@@ -1,0 +1,17 @@
+node_modules
+.pnpm-store
+dist
+.git
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+pnpm-debug.log*
+coverage
+.vite
+.DS_Store
+README.md
+TODO.md
+plan.md
+tests

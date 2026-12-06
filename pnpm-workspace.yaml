@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+  bufferutil: false
+patchedDependencies:
+  chemicaljs@3.3.0: patches/chemicaljs@3.3.0.patch
